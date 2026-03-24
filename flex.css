@@ -1,0 +1,16 @@
+.div1{
+    border: 1px solid black;
+    height: 500px;
+    width: 900px;
+    margin-left: 250px;
+    display: flex;
+    justify-content:space-evenly;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+}
+.div2{
+    border: 1px solid red;
+    height: 100px;
+    width: 150px;
+    margin-top: 10px;
+}

@@ -1,0 +1,29 @@
+.padding{
+    height: 80px;
+    width: 200px;
+    border: 2px solid rgb(4, 4, 4);
+    margin-left: 600px;
+    padding: 40px;
+}  
+.padding1{
+     height: 50px;
+    width: 300px;
+    border: 2px solid rgb(4, 4, 4);
+    margin-left: 550px;
+    padding: 40px;
+}
+.padding2{
+     height: 80px;
+    width: 200px;
+    border: 2px solid rgb(4, 4, 4);
+    margin-left: 600px;
+    padding: 40px;
+}
+.padding3{
+     height: 50px;
+    width: 300px;
+    border: 2px solid rgb(4, 4, 4);
+    margin-left: 550px;
+    padding: 40px;
+}
+}

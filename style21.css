@@ -1,0 +1,432 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.bii{
+    border: 1px solid rgb(234, 87, 202);
+    height: 50px;
+    width: 1422px;
+    background-color: palevioletred;
+}
+h2{
+    color: white;
+}
+.lists{
+    display: flex;
+    gap: 20px;
+    margin-left: 500px;
+    margin-top: -20px;
+    color: white;
+    font-size: medium;
+}
+.lists li{
+    list-style: none;
+}
+.ppp{
+    border: 2px solid rgb(6, 6, 6);
+    height: 20px;
+    width: 100px;
+    border-radius: 50px;
+    margin-left: 1270px;
+    margin-top: -35px;
+    background-color: beige;
+}
+.cii{
+    margin-left: 12px;
+    cursor: pointer;
+}
+.vvv{
+    border: 1px solid black;
+    height: 600px;
+    width: 1200px; 
+    background-color: rgb(243, 204, 173);
+    border-radius: 50px;
+    margin-left: 100px;
+}
+.image{
+    height: 400px;
+    width: 500px;
+    border-radius: 50px;
+    margin-left: 50px;
+    margin-top: 80px;
+    /* transition: 0.1s ease; */
+}
+.image:hover{
+    transform: scaleY(120%);
+}
+h1{
+    text-align: center;
+    margin-top: -400px;
+    margin-left: 250px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
+.mio{
+    font-size: 20px;
+    margin-left: 600px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 20px;
+}
+.piu{
+    border: 1px solid white;
+    height: 20px;
+    width: 100px;
+    border-radius: 50px;
+    background-color: white;
+    margin-left: 550px;
+    position: relative;
+}
+.fb{
+    position: absolute;
+    top: 20%;
+    left: 120%;
+}
+.sss{
+    margin-left: 20px;
+    cursor: pointer;
+}
+.art{
+    font-size: 50px;
+    margin-top: 20px;
+    margin-left: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.photo0{
+    height:250px;
+    width: 450px;
+    background-image: url("calculator.jpg");
+    background-repeat: no-repeat;
+     background-size: 450px;
+     /* background-attachment: fixed;  */
+     margin-left: 18px;
+     margin-top: 20px;
+     border: 1px solid black;
+     border-radius: 50px;
+}
+.type{
+    font-size: 35px;
+    color: white;
+     margin-top: 200px; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.uio{
+    border: 1px solid rgb(241, 9, 9);
+    height: 20px;
+    width: 70px;
+    margin-top: -230px;
+    margin-left: 60px;
+    background-color: red;
+}
+.qwe{
+    color: white;
+    margin-left: 3px;
+}
+.rew{
+     border: 1px solid rgb(241, 9, 9);
+    height: 20px;
+    width: 80px;
+    background-color: red;
+    margin-left: 360px;
+    margin-top: -25px;
+}
+.bhu{
+    color: white;
+}
+.photo:hover{
+    transform: scaleY(120%);
+}
+.clean{
+    height: 230px;
+    width: 400px;
+    background-image: url("ink\ stained.jpg");
+    background-repeat: no-repeat;
+    background-size: 420px;
+    margin-left: 540px;
+    margin-top: -40px;
+    border: 1px solid black;
+    border-radius: 60px;
+}
+.color{
+    font-size: 35px;
+    color: rgb(7, 7, 7);
+    margin-top: 150px;
+}
+.kkk{
+    border: 1px solid rgb(252, 3, 3);
+    height: 20px;
+    width: 80px;
+    margin-top: -170px;
+    margin-left: 20px;
+    background-color: red;
+}
+.life{
+    color: white;
+    margin-left: 6px;
+}
+.date{
+    border: 1px solid red;
+    height: 20px;
+    width: 80px;
+    margin-left: 300px;
+    margin-top: -20px;
+    background-color: red;
+    color: white;
+}
+.nice{
+    height:250px;
+    width: 450px;
+    background-image: url("people.webp");
+    background-repeat: no-repeat;
+     background-size: 450px;
+     /* background-attachment: fixed;  */
+     margin-left: 970px;
+     margin-top: -250px;
+     border: 1px solid black;
+     border-radius: 50px;
+}
+.how{
+    font-size: 35px;
+    color: white;
+    margin-top:150px ;
+}
+.plss{
+    border: 1px solid rgb(241, 9, 9);
+    height: 20px;
+    width: 75px;
+    margin-top: -220px;
+    margin-left: 1000px;
+    background-color: red;
+}
+.one{
+    color: white;
+    margin-left: -3pxpx;
+}
+.okay{
+     border: 1px solid rgb(241, 9, 9);
+    height: 20px;
+    width: 80px;
+    background-color: red;
+    margin-left: 1300px;
+    margin-top: -25px;
+}
+.phone{
+    height:250px;
+    width: 450px;
+    background-image: url("sunrise.jpg");
+    background-repeat: no-repeat;
+     background-size: 450px;
+     /* background-attachment: fixed;  */
+     margin-left: 18px;
+     margin-top: 250px;
+     border: 1px solid black;
+     border-radius: 50px;
+}
+.text{
+    font-size: 30px;
+    color: white;
+     margin-top: 178px; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.ui{
+    border: 1px solid rgb(241, 9, 9);
+    height: 20px;
+    width: 70px;
+    margin-top: -230px;
+    margin-left: 60px;
+    background-color: red;
+}
+.text2{
+    color: white;
+    margin-left: 3px;
+}
+.rw{
+     border: 1px solid rgb(241, 9, 9);
+    height: 20px;
+    width: 85px;
+    background-color: red;
+    margin-left: 360px;
+    margin-top: -25px;
+}
+.text3{
+    color: white;
+}
+.sab{
+    height: 230px;
+    width: 400px;
+    background-image: url("yoga.jpg");
+    background-repeat: no-repeat;
+    background-size: 420px;
+    margin-left: 540px;
+    margin-top: -40px;
+    border: 1px solid black;
+    border-radius: 60px;
+}
+.text4{
+    font-size: 35px;
+    color: rgb(252, 251, 251);
+    margin-top: 178px;
+    margin-left: 30px;
+    
+}
+.prapti{
+    border: 1px solid rgb(252, 3, 3);
+    height: 20px;
+    width: 85px;
+    margin-top: -170px;
+    margin-left: 20px;
+    background-color: red;
+}
+.text5{
+    color: white;
+    margin-left: 17px;
+}
+.text6{
+    border: 1px solid red;
+    height: 20px;
+    width: 80px;
+    margin-left: 300px;
+    margin-top: -20px;
+    background-color: red;
+    color: white;
+}
+.excellent{
+    height:250px;
+    width: 450px;
+    background-image: url("copy.jpg");
+    background-repeat: no-repeat;
+     background-size: 450px;
+     /* background-attachment: fixed;  */
+     margin-left: 970px;
+     margin-top: -250px;
+     border: 1px solid black;
+     border-radius: 50px;
+}
+.grade{
+    font-size: 35px;
+    color: white;
+    margin-top: 150px;
+}
+.five{
+    border: 1px solid rgb(241, 9, 9);
+    height: 20px;
+    width: 75px;
+    margin-top: -220px;
+    margin-left: 1000px;
+    background-color: red;
+}
+.onev{
+    color: white;
+    margin-left: -3pxpx;
+}
+.six{
+     border: 1px solid rgb(241, 9, 9);
+    height: 20px;
+    width: 85px;
+    background-color: red;
+    margin-left: 1300px;
+    margin-top: -25px;
+}
+.soooa{
+    color: white;
+}
+.stay{
+    border: 1px solid black;
+    height: 300px;
+    width: 1200px;
+    border-radius: 50px;
+    margin-top: 260px;
+    margin-left: 80px;
+    background-color: burlywood;
+}
+.subs{
+    font-size: 50px;
+    margin-left: 500px;
+    margin-top: 60px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.inbox{
+    font-size: 30px;
+    margin-left: 200px;
+    margin-top: 40px;
+}
+.period{
+    border: 1px solid black;
+    height: 20px;
+    width: 250px;
+    margin-left: 300px;
+    background-color: rgb(166, 171, 145);
+    border-radius: 50px;
+}
+.email{
+    color: white;
+    margin-left: 15px;
+}
+.mobile{
+     border: 1px solid black; 
+     height: 20px;
+    width: 100px; */
+    border-radius: 50px;
+    margin-left: 600px;
+    margin-top: -25px;
+    background-color: rgb(167, 169, 144);
+    border-radius: 50px;
+}
+.dfg{
+    color: white;
+    margin-left: 10px;
+}
+.mobile:hover{
+    transform: scaleY(-12%);
+}
+.period:hover{
+    transform: scaleY(-12%);
+}
+.last{
+    border: 1px solid black;
+    height: 300px;
+    width: 1420px;
+    background-color: plum;
+}
+.sii{
+    font-size: 40px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.vii{
+    margin-left: 230px;
+    font-size: larger;
+}
+.nii{
+    margin-left: 600px;
+    font-size: 30px;
+    margin-top: -70px;
+}
+.mni{
+    margin-left: 600px;
+    font-size: larger;
+}
+.jii{
+    font-size: 30px;
+    margin-left: 230px;
+}
+.lasttt{
+    font-size: 30px;
+    margin-left: 1030px;
+    margin-top: -120px;
+}
+.bai{
+    text-align: center;
+    margin-top: 20px;
+}
+ul li:hover{
+    color: aqua;
+    cursor: pointer;
+
+}
+.cii:hover{
+    color: aqua;
+}
+.sss:hover{
+    color: aqua;
+}

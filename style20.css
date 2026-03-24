@@ -1,0 +1,37 @@
+.aii{
+    border: 2px solid black;
+    height: 750px;
+    width: 1230px;
+    background-color: gainsboro;
+}
+.bii{
+    width: 500px;
+    height: 600px;
+    margin-left: 150px;
+}
+.cii{
+    font-size: larger;
+    margin-top: -85px;
+     margin-left: 300px; 
+    color: white;
+}
+.dii{
+    margin-top: -500px;
+    margin-left: 400px;
+}
+.eii{
+    margin-left: 300px;
+}
+.fii{
+    margin-left: 200px;
+}
+.gii{
+    border: 1px solid rgb(216, 173, 180);
+    height: 25px;
+    width: 200px;
+    margin-left: 300px;
+    background-color: rgb(211, 184, 188);
+}
+.eii:hover{
+    cursor: pointer;    
+}

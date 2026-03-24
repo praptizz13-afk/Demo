@@ -1,0 +1,33 @@
+.div1{
+    border: 1px solid black;
+    height: 550px;
+    width: 400px;
+    margin: auto;
+    background-color: lightsteelblue;
+    margin-top: 100px;
+}
+.hii{
+    margin-left: 50px;
+}
+.hello{
+    margin-left: 25px;
+
+}
+.div2{
+    height: 200px;
+    width: 300px;
+    border-radius: 20px;
+    margin-top: 45px;
+     margin-left: 50px; 
+    margin-right: 500px; 
+}
+.div3{
+    border: 1px solid black;
+     border-radius: 20px;
+     height: 40px;
+     width: 350px;
+     margin-top: 10px;
+     margin-left: 25px;
+     background-color: rgb(206, 200, 200);
+    
+}

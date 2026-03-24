@@ -1,0 +1,40 @@
+/* button{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+button:hover{
+    background-color: green;
+    color: red;
+    font-size: 16px;
+    height: 50px;
+    width: 50px;
+    text-decoration: underline;
+
+/* } */
+h2:hover{
+    color: red;
+}
+button:hover{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+}
+.ei:hover{
+    height: 50px;
+    width: 100px;
+    background-color: aqua;
+
+}
+.ai:hover{
+    height: 50px;
+    width: 100px;
+    background-color: aqua;
+}
+.bi{
+    color: red;
+    text-align: underli;
+}
+.di:hover{
+    background-color: rgb(250, 21, 224);
+}

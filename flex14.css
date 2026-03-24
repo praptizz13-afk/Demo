@@ -1,0 +1,97 @@
+.ai{
+    border: 1px solid blue;
+    height: 55px;
+    width: 1435px;
+    margin-left: -7px;
+    background-color: blue;
+    color: white;
+    margin-top: -8px;
+}
+.bi{
+    margin-left: 25px;
+   
+    margin-top: -7px;
+   
+}
+.ci{
+    margin-left: 25px;
+    margin-top: 40px
+    
+}
+.di{
+    border: 1px solid blue;
+    height: 20px;
+    width: 60px;
+    background-color: rgb(223, 74, 228);
+    color: white;
+    margin-left: 1340px;
+    margin-top: -10px;
+}
+.hii{
+    margin-top: 80px;
+    margin-left: 20px;
+}
+.hello{
+    margin-left: 20px;
+    font-size: medium;
+}
+.mee{
+    border: 2px solid rgb(21, 6, 238);
+    height: 30px;
+    width: 80px;
+    background-color: rgb(99, 4, 253);
+    margin-left: 20px;
+    color: white;
+}
+.yes{
+    border: 1px solid black;
+    height: 200px;
+    width: 500px;
+    background-color: grey;
+    margin-top: -120px;
+    margin-left: 750px;
+}
+.gi{
+    border: 1px solid grey;
+    height: 400px;
+    width: 1430px;
+    background-color: antiquewhite;
+    flex-wrap: wrap;
+}
+.hi{
+    border: 1px solid rgb(7, 7, 7);
+    height: 110px;
+    width: 200px;
+    margin-left: 100px;
+    margin-top: 80px;
+    background-color: whitesmoke;
+    flex-direction: row;
+}
+.ii{
+     border: 1px solid grey;
+    height: 400px;
+    width: 1430px;
+    background-color: antiquewhite;
+}
+.ij{
+      border: 1px solid rgb(7, 7, 7);
+    height: 110px;
+    width: 200px;
+    margin-left: 100px;
+    margin-top: 80px;
+}
+.ji{
+      border: 1px solid grey;
+    height: 400px;
+    width: 1430px;
+}
+.li{
+        border: 1px solid rgb(7, 7, 7);
+    height: 110px;
+    width: 200px;
+    margin-left: 100px;
+    margin-top: 80px;
+    background-color: whitesmoke;
+}
+
+

@@ -1,0 +1,39 @@
+.h1{
+    color: red;
+}
+.h2{
+    color: rgb(7, 245, 7);
+}
+.hi{
+    height: 400px;
+    width: 150px;
+    background-color: black;
+}
+.div1{
+    height: 100px;
+    width: 100px;
+     border: 1px solid; color: brown; 
+     background-color: brown; 
+     border-radius: 50%; 
+      border-bottom-right-radius: 14px;  
+} 
+.div2{ 
+     height: 100px; 
+    width: 100px; 
+     border: 1px solid; color: brown; 
+    background-color: rgb(34, 214, 28);
+     border-radius: 50%;
+     border-bottom-right-radius: 14px;  
+ }
+.div1{
+    height: 350px;
+    width: 200px;
+    border: 1px solid black;
+    border-radius: 15px;
+}
+.div2{
+     height: 350px;
+    width: 200px;
+    border: 1px solid black;
+    border-radius: 15px;
+}

@@ -1,0 +1,25 @@
+
+.aii{
+    border: 1px solid red;
+    height: 130px;
+    width: 1420px;
+    margin-top: -7px;
+    margin-left: -7px;
+    background-color: red;  
+}
+.lists{
+   display: flex;
+   gap: 20px;
+   margin-left: 550px;
+   color: white; 
+}
+.lists li{
+    list-style: none;  
+}
+.image{
+    height: 600px;
+    width: 1418px;
+    background-image: url("./Cafe-Menu.jpg");
+    background-size: 500px;
+    margin-left: -6px;
+}
